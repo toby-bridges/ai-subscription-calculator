@@ -48,7 +48,7 @@ export default function Home() {
         
         {/* 底部署名 */}
         <footer className="text-center text-gray-500 text-sm py-6">
-          <p>Made with 💸 by AI订阅计算器</p>
+          <p>Made with 💸 by 李韭二</p>
         </footer>
       </div>
     </main>

@@ -30,9 +30,9 @@ export interface Comparison {
 
 export function generateComparisons(perSecond: number): Array<{icon: string, text: string, cost: string}> {
   const scenarios: Comparison[] = [
-    { icon: '📱', text: '刷一条抖音（15秒）', duration: 15 },
     { icon: '💼', text: '开会摸鱼10分钟', duration: 600 },
     { icon: '☕', text: '喝杯咖啡休息15分钟', duration: 900 },
+    { icon: '🎬', text: '看一部电影2小时', duration: 7200 },
     { icon: '🛌', text: '睡一觉8小时', duration: 28800 },
   ];
   
